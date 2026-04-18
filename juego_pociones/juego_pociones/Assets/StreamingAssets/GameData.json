@@ -1,0 +1,69 @@
+{
+  "ingredientes": [
+    {
+      "nombre": "HongoBrillante",
+      "valor": 10,
+      "iconoId": "Potion4"
+    },
+    {
+      "nombre": "RaizdeSombra",
+      "valor": 15,
+      "iconoId": "Potion5"
+    },
+    {
+      "nombre": "PolvoEstelar",
+      "valor": 25,
+      "iconoId": "Potion1"
+    },
+    {
+      "nombre": "EscamadeSalamandra",
+      "valor": 20,
+      "iconoId": "Potion3"
+    },
+    {
+      "nombre": "NectardeHada",
+      "valor": 30,
+      "iconoId": "Potion2"
+    },
+    {
+      "nombre": "ExtractodeVeneno",
+      "valor": 12,
+      "iconoId": "Potion6"
+    },
+    {
+      "nombre": "ExtractodeVidaMagica",
+      "valor": 18,
+      "iconoId": "Grapes"
+    }
+  ],
+  "recetas": [
+    {
+      "id": 1,
+      "nombre": "Pocion de Vision",
+      "objetivos": [
+        {
+          "ingrediente": "HongoBrillante",
+          "cantidad": 2
+        },
+        {
+          "ingrediente": "PolvoEstelar",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Elixir de Fuego",
+      "objetivos": [
+        {
+          "ingrediente": "EscamadeSalamandra",
+          "cantidad": 2
+        },
+        {
+          "ingrediente": "RaizdeSombra",
+          "cantidad": 1
+        }
+      ]
+    }
+  ]
+}
